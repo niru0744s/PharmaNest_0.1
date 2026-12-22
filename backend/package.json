@@ -15,7 +15,7 @@
     "@google/genai": "^2.27.0",
     "@google/generative-ai": "^0.24.1",
     "bcryptjs": "^3.0.3",
-    "bullmq": "^5.58.5",
+    "bullmq": "^6.9.0",
     "cloudinary": "^1.41.3",
     "cors": "^2.8.5",
     "csvtojson": "^2.0.14",
